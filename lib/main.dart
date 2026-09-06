@@ -30,7 +30,7 @@ class SakhiCareApp extends StatelessWidget {
     return SafeArea(
       top: false,
       child: MaterialApp(
-        title: 'maid App',
+        title: 'MaidApp',
         theme: AppTheme.lightTheme,
         home: const RoleRouter(),
         debugShowCheckedModeBanner: false,
