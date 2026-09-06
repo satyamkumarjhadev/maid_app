@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "173313992718",
+    "project_id": "mainserviceapp",
+    "storage_bucket": "mainserviceapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:173313992718:android:9822205627cd9044e9345f",
+        "android_client_info": {
+          "package_name": "com.maid.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAjiuEKok66t2MoN-DRPeWvcZG_c-eL6A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
